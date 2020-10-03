@@ -5,6 +5,8 @@
 
 ***
 
+Allgemeines zum Adapter:
+
 * [Icon Overwiev](http://icontwo.inventwo.com/)
 
 Hier findest Du unseren Widget Adapter
