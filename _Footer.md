@@ -1,0 +1,1 @@
+Viel Spaß mit unserem Icon Adpater wünscht das Team von [inventwo](https://inventwo.com) (jkvarel & skvarel)
