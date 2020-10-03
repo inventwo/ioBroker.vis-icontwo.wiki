@@ -4,4 +4,4 @@
 
 Hier findest Du unseren Widget Adapter
 
-* [vis-inventwo[(https://github.com/inventwo/ioBroker.vis-inventwo) 
+* [vis-inventwo](https://github.com/inventwo/ioBroker.vis-inventwo) 
