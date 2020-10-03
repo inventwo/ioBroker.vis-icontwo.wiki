@@ -1,1 +1,1 @@
-![inventwo](http://icontwo.inventwo.com/Brands/inventwo_b.png) Viel Spaß mit unserem Icon Adpater wünscht das Team von [inventwo](https://inventwo.com) (jkvarel & skvarel)
+Viel Spaß mit unserem Icon Adpater wünscht das Team von [inventwo](https://inventwo.com) (jkvarel & skvarel)
