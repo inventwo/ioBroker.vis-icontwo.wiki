@@ -2,7 +2,7 @@
 
 ### Willkommen auf der Wiki vom vis-icontwo Adapter.
 ![Number of Installations (stable)](http://iobroker.live/badges/vis-icontwo-stable.svg) [![NPM version](http://img.shields.io/npm/v/iobroker.vis-icontwo.svg)](https://www.npmjs.com/package/iobroker.vis-icontwo)
-<br>
+<br><br>
 
 ***
 
