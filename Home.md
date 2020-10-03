@@ -1,4 +1,4 @@
-<div style="text-align: right">![inventwo](http://icontwo.inventwo.com/Brands/inventwo_b.png)</div>
+<div align="right">![inventwo](http://icontwo.inventwo.com/Brands/inventwo_b.png)</div>
 ***
 
 ### Willkommen auf der Wiki vom vis-icontwo Adapter.
