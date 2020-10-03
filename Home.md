@@ -1,6 +1,7 @@
 <img align="right" src="http://icontwo.inventwo.com/Brands/inventwo_b.png">
 
 ### Willkommen auf der Wiki vom vis-icontwo Adapter.
+![latest](https://www.npmjs.com/package/iobroker.vis-icontwo)
 <br>
 
 ***
