@@ -1,6 +1,5 @@
 <img align="right" src="http://icontwo.inventwo.com/Brands/inventwo_b.png">
 
-
 ### Willkommen auf der Wiki vom vis-icontwo Adapter.
 
 * [Icon Overwiev](http://icontwo.inventwo.com/)
