@@ -8,7 +8,7 @@
 
 Allgemeines zum Adapter:
 
-* [Der Icon Adapter](https://github.com/inventwo/ioBroker.vis-icontwo/wiki/Der-Icon-Adapter)
+* [Der Icon Adapter / Anleitung](https://github.com/inventwo/ioBroker.vis-icontwo/wiki/Der-Icon-Adapter)
 
 * [Icon Overwiev](http://icontwo.inventwo.com/)
 
